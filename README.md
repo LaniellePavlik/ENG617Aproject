@@ -15,4 +15,4 @@ The Google Drive path will need to be customized to match the user's file organi
 
 `results.tsv` contains the count of correct, incorrect, abstained, and error responses on sentences with up to 200 edits with the temperature set to 0.
 
-`results_original_temperature.tsv` contains the count of correct, incorrect, abstained, and error responses on sentences with up to 200 edits with the default temperature.
+`results_original_temperature.tsv` contains the count of correct, incorrect, and abstained responses on sentences with up to 200 edits with the default temperature.
